@@ -98,3 +98,14 @@ src/main/java/com/codegama/todolistapplication/
 3. Two exact alarms are scheduled: one **10 minutes before** the due time and one **at** the due time.
 4. When an alarm fires, a notification (with sound) is shown - even after a device restart.
 5. Track everything at a glance in the **calendar view**, and mark tasks complete when you're done.
+
+---
+
+### Built by Nima Zare
+
+**Nima Zare** — Full-Stack Developer & Product Builder · Shiraz, Iran · remote worldwide
+
+- Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/)
+- GitHub: [@nimabuild](https://github.com/nimabuild)
+- LinkedIn: [nima-zare-dev](https://www.linkedin.com/in/nima-zare-dev/)
+- Email: nima1991zare@gmail.com
